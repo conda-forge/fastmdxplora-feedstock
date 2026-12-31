@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fastmdxplora
-  version: "2.6.1"
+  version: "2.6.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 9b9300b24a2781c365ba57c81c6479fd72584931920ad1da70bfd34d1e72fe17
+  sha256: 5f6776ec5c9a28d22af966b94188236e95b84311f431054ab205fa326c9c140a
 
 build:
   noarch: python
